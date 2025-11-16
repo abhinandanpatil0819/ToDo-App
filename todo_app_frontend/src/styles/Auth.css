@@ -1,0 +1,78 @@
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6f9;
+  font-family: Arial, sans-serif;
+}
+
+.auth-box {
+  width: 350px;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.auth-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+.auth-input {
+  width: 91%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.auth-input:focus {
+  border-color: #4a90e2;
+  outline: none;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.4);
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background: #4a90e2;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-btn:hover {
+  background: #3a7bc1;
+}
+
+.auth-link-btn {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid #4a90e2;
+  color: #4a90e2;
+  margin-top: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.auth-link-btn:hover {
+  background: #4a90e2;
+  color: white;
+}
+
+.auth-msg {
+  text-align: center;
+  margin-top: 10px;
+  color: red;
+}
